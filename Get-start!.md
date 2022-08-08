@@ -4,7 +4,7 @@
 
 #### Open the file **named**: _build.gradle_
 1. **Change** the line _**18**_ "io.github.axst.launch.TCLTweaker" to your _**tweaker dir**_!
-2. **Change** the line _**19**_ with your **_client name_** **(will be the most important part of this setup)** (_dont_ touch **"mixins."**)!
+2. **Change** the line _**19**_ with your **_client name_** **(will be the most important part of this setup)**
 3. **Change** the line _**25**_ with your _**client version**_!
 4. **Change** the line _**26**_ with **your group** id _ex_: "io.github.axst"!
 
