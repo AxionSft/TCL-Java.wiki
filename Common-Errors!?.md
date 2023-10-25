@@ -12,3 +12,10 @@ Those **errors** aren't _hard_ to **fix** so **don't** worry we _have_ a **fix**
 2. **Click** the `refresh icon`
 
 **Done**, you have **fixed** this **horrible** _error_!
+
+### Still got the error?
+Make sure you have setted the project to **JAVA 8**
+1. clean the project
+2. check step above
+
+**Done**, you fixed it again!
